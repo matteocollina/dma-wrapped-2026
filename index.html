@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <title>Frontend Wrapped 2026 · DMA</title>
+  <link rel="icon" href="assets/dma.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="wrapped.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.5q0-2.6 2.4-1.3l13 7.5q2.2 1.3 0 2.6l-13 7.5Q5 22.1 5 19.5Z"/></symbol>
+    <symbol id="shine" viewBox="0 0 100 120"><path fill="currentColor" stroke="none" d="M50 0C45 42 39 52 0 60c39 7 45 18 50 60 6-42 12-53 50-60C62 52 56 42 50 0Z"/></symbol>
+  </svg>
+
+  <header>
+    <a class="brand" href="#intro" aria-label="DMA Frontend Team, torna alla copertina">
+      <img src="assets/dma.svg" alt="DMA">
+      <span>Frontend Team</span>
+    </a>
+    <div class="tools">
+      <button id="audio" class="circle" aria-pressed="false" aria-label="Musica" title="Attiva la musica (M)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/>
+          <path class="mute" d="M3 21 21 3"/>
+        </svg>
+      </button>
+      <button id="fullscreen" class="circle" aria-label="Schermo intero" title="Schermo intero (F)">
+        <svg aria-hidden="true"><use href="#expand"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="cover active" aria-label="Copertina">
+      <div class="springs" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+          <g id="left-spring"></g>
+          <g id="right-spring"></g>
+        </svg>
+      </div>
+      <div class="lockup">
+        <h1>
+          <span>Frontend</span>
+          <span>Wrapped</span>
+          <span class="year">2026</span>
+          <svg class="spark" aria-hidden="true"><use href="#shine"/></svg>
+          <svg class="spark small" aria-hidden="true"><use href="#shine"/></svg>
+        </h1>
+        <button class="cta" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Inizia il Wrapped</button>
+      </div>
+    </section>
+    <section id="hubspot" class="chapter" aria-label="HubSpot Theme Template">
+      <div class="copy">
+        <p class="label">Template · HubSpot</p>
+        <h2>HubSpot<br> Theme Template</h2>
+        <p>Per ogni nuovo sito HubSpot partiamo da un tema DMA con moduli, template HubL e Tailwind CSS già pronti.</p>
+        <p>Ognuno ha la sua anteprima su HubSpot. Possiamo lavorare in parallelo senza sovrascrivere le modifiche degli altri.</p>
+        <a class="detail" href="https://github.com/DMA-digital-for-business/dma-hs-theme-template" target="_blank" rel="noopener">Apri su GitHub <svg aria-hidden="true"><use href="#link"/></svg></a>
+      </div>
+      <svg class="art" viewBox="0 0 540 540" aria-hidden="true">
+        <g transform="rotate(-10 270 270)">
+          <g id="windows"></g>
+          <g stroke="var(--ink)" stroke-width="8">
+            <rect x="38" y="60" width="418" height="308" rx="22" fill="var(--accent)"/>
+            <path d="M38 116H456"/>
+            <path d="M68 89h1m24 0h1m24 0h1" stroke-width="13"/>
+            <rect x="65" y="141" width="161" height="201" rx="10" fill="var(--ink)"/>
+            <path d="M257 162h165m-165 34h136m-136 34h151m-151 34h91" stroke-width="13"/>
+            <rect x="250" y="298" width="106" height="44" rx="22" fill="var(--ink)" stroke="none"/>
+            <path d="M88 313l52-80 32 41 16-21 25 60Z" fill="var(--accent)" stroke="none"/>
+            <circle cx="174" cy="197" r="24" fill="var(--accent)" stroke="none"/>
+          </g>
+        </g>
+        <path stroke="var(--ink)" stroke-width="9" fill="var(--paper)" d="m356 232 158 89-62 17 45 76-42 24-43-78-44 47Z"/>
+        <use href="#shine" x="431" y="12" width="93" height="110"/>
+      </svg>
+    </section>
+
+    <section id="toolz" class="chapter" aria-label="Marketing Toolz">
+      <div class="copy">
+        <p class="label">Automazioni · Marketing e SEO</p>
+        <h2>Marketing<br> Toolz</h2>
+        <p>Prima di andare online, i nostri strumenti cercano link rotti e lanciano gli audit Lighthouse. Per gli e-commerce generano i feed prodotto per Google, Meta e Microsoft.</p>
+        <p>Su HubSpot possiamo aggiornare i metadati in blocco e ottimizzare le immagini senza cambiarne l’URL.</p>
+        <a class="detail" href="https://github.com/DMA-digital-for-business/marketing-toolz" target="_blank" rel="noopener">Apri su GitHub <svg aria-hidden="true"><use href="#link"/></svg></a>
+      </div>
+      <svg class="art" viewBox="0 0 540 540" aria-label="7 strumenti">
+        <g id="disc"></g>
+        <circle cx="270" cy="270" r="163" fill="var(--accent)" stroke="none"/>
+        <g transform="rotate(-9 270 270)" fill="var(--ink)" stroke="none" text-anchor="middle">
+          <text x="260" y="331" font-size="290" font-weight="1000">7</text>
+          <text x="270" y="384" font-size="38" font-weight="900" letter-spacing="-2">strumenti</text>
+        </g>
+        <use href="#shine" x="385" y="32" width="118" height="144"/>
+        <use href="#shine" x="485" y="28" width="46" height="56"/>
+        <use href="#shine" x="20" y="344" width="90" height="112"/>
+      </svg>
+    </section>
+
+    <section id="app" class="chapter" aria-label="Frontend App Template">
+      <div class="copy">
+        <p class="label">Template · Next.js</p>
+        <h2>Frontend<br> App Template</h2>
+        <p>Le nuove app partono con Next.js 16, TypeScript e Tailwind CSS 4. Per ciascuna costruiamo un design system sui componenti shadcn/ui.</p>
+        <p>Le skill guidano gli agenti AI nel progetto. I controlli automatici verificano ogni pull request.</p>
+        <a class="detail" href="https://github.com/DMA-digital-for-business/frontend-app-template" target="_blank" rel="noopener">Apri su GitHub <svg aria-hidden="true"><use href="#link"/></svg></a>
+      </div>
+      <svg class="art" viewBox="0 0 540 540" aria-hidden="true">
+        <g id="layers" transform="rotate(8 270 270)"></g>
+        <g stroke="var(--ink)" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter" transform="translate(270 149) rotate(8) skewX(-17) scale(1 .7)">
+          <path d="m-63 -42-55 42 55 42m126-84 55 42-55 42"/>
+          <path d="M15-69-15 69"/>
+        </g>
+        <use href="#shine" x="402" y="6" width="98" height="120"/>
+        <use href="#shine" x="38" y="375" width="75" height="94"/>
+      </svg>
+    </section>
+
+    <section id="shadcn" class="chapter" aria-label="Da UX a frontend con shadcn">
+      <div class="copy">
+        <p class="label">Framework · Design to code</p>
+        <h2>Da UX a frontend<br> con shadcn</h2>
+        <p>Con gli stessi componenti in Figma e nel codice, UX e sviluppo personalizzano la UI senza rifare la libreria ogni volta.</p>
+        <p>Lo abbiamo provato su HT Instruments e su due progetti di Metodo Merenda, Foglina e App Contenuti.</p>
+        <a class="detail" href="https://app.notion.com/p/Standardizzazione-e-Scalabilit-del-Flusso-Design-to-Code-3a7d5e08cce98035946df76a31ad7ac3?source=copy_link" target="_blank" rel="noopener">Framework su Notion <svg aria-hidden="true"><use href="#link"/></svg></a>
+      </div>
+      <div class="art result">
+        <div>Da <strong>45 min</strong></div>
+        <div>a <strong>2 ore</strong></div>
+        <p>per la prima versione del frontend con Codex</p>
+      </div>
+    </section>
+
+    <section id="blueprint" class="chapter" aria-label="Experience Blueprint Framework">
+      <div class="copy">
+        <p class="label">Framework · Strategia UX</p>
+        <h2>Experience<br> Blueprint</h2>
+        <p>Prima di disegnare la UI, usiamo dati, ricerca e contenuti per definire lo scopo di ogni pagina. Ordiniamo le sezioni seguendo le domande dell’utente e le traduciamo in moduli per il CMS.</p>
+        <p>Per <strong>DAVI</strong> abbiamo tradotto l’analisi UX di ottobre–dicembre 2025 nel wireframe della homepage, poi nel sito oggi online.</p>
+      </div>
+      <svg class="art" viewBox="0 0 540 540" aria-hidden="true">
+        <g transform="rotate(8 270 270)" stroke-width="6">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" opacity=".28" stroke-width="2"/></pattern>
+          </defs>
+          <rect x="36" y="36" width="468" height="468" fill="url(#grid)" stroke-width="2"/>
+          <path d="M109 144H58V408H108M418 267h66v136h-66" stroke-dasharray="12 15"/>
+          <g fill="var(--ink)">
+            <rect x="102" y="84" width="336" height="183" rx="10"/>
+            <rect x="102" y="295" width="155" height="155" rx="10"/>
+            <rect x="283" y="295" width="155" height="155" rx="10"/>
+          </g>
+          <path d="M102 129h336M126 107h1m16 0h1m16 0h1M131 164h123m-123 22h93m-93 22h105M283 295l155 155m0-155L283 450"/>
+          <circle cx="352" cy="198" r="43" fill="var(--accent)" stroke="none"/>
+          <circle cx="179" cy="353" r="26"/>
+          <path d="M143 410h72" stroke-width="13"/>
+        </g>
+        <g transform="rotate(-12 411 400)" stroke="none">
+          <ellipse cx="409" cy="406" rx="128" ry="68" fill="var(--other)"/>
+          <text x="405" y="430" text-anchor="middle" fill="var(--ink)" font-size="78" font-weight="1000" letter-spacing="-5">DAVI</text>
+        </g>
+      </svg>
+    </section>
+
+    <section id="reporty" class="chapter" aria-label="Reporty">
+      <div class="copy">
+        <p class="label">Prodotto · Revisione web</p>
+        <h2>Reporty</h2>
+        <p>«Quale pulsante?» Con Reporty, clienti e designer indicano il punto esatto da correggere direttamente sulla pagina del sito o dell’app.</p>
+        <p>Noi sviluppatori seguiamo ogni segnalazione fino alla correzione da un’unica dashboard condivisa.</p>
+      </div>
+      <svg class="art" viewBox="0 0 540 540" aria-hidden="true">
+        <g transform="rotate(-9 250 260)">
+          <g id="comments"></g>
+          <path d="M138 210h1m86 0h1m86 0h1" stroke="var(--ink)" stroke-width="46"/>
+        </g>
+        <circle cx="407" cy="351" r="108" fill="var(--other)" stroke="var(--ink)" stroke-width="8"/>
+        <path d="m354 348 33 37 74-73" stroke-width="24" stroke="var(--ink)"/>
+        <use href="#shine" x="404" y="5" width="105" height="128"/>
+      </svg>
+    </section>
+
+    <section id="thanks" class="chapter" aria-label="Grazie, team!">
+      <div class="copy">
+        <p class="label">DMA · Frontend Wrapped 2026</p>
+        <h2>Grazie,<br> team!</h2>
+        <button id="restart" class="cta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8.5 8.5 0 1 1 1.6 7M4 4v6h6"/></svg>
+          Rivedi il Wrapped
+        </button>
+      </div>
+      <div class="art portrait">
+        <img src="assets/Ritratto di squadra Frontendisti Anonimi.png" alt="Ritratto di squadra dei Frontendisti Anonimi di DMA" width="1254" height="1254">
+        <svg aria-hidden="true"><use href="#shine"/></svg>
+      </div>
+    </section>
+  </main>
+
+  <nav aria-label="Navigazione della presentazione">
+    <button id="prev" class="circle" aria-label="Indietro" title="Indietro (←)" disabled><svg aria-hidden="true"><use href="#forward"/></svg></button>
+    <span id="current">01</span>
+    <div id="steps"></div>
+    <span id="total"></span>
+    <button id="next" class="circle" aria-label="Avanti" title="Avanti (→)"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+  </nav>
+  <div id="announcement" aria-live="polite" class="sr"></div>
+</body>
+</html>
